@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#222920">
+<meta name="description" content="Четыре формата годового прогноза на 2027 год от Ирины Старшиновой. Сравните состав, форматы и стоимость.">
+<title>Годовой прогноз Бацзы на 2027 год — Ирина Старшинова</title>
+<style>
+:root {
+  color-scheme: light;
+  --cream: #f8f4eb;
+  --paper: #fffdf8;
+  --ink: #272b22;
+  --olive: #222920;
+  --muted: #585b4c;
+  --gold: #dec18a;
+  --line: #d9cbb3;
+  font-family: "Aptos","Segoe UI",Arial,sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  font-synthesis:none;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin: 0;
+  line-height:1.55;
+}
+
+h1,h2,h3,p {
+  margin:0;
+}
+
+a {
+  color:inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid #a87834;
+  outline-offset:4px;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+section[id] {
+  scroll-margin-top:1rem;
+}
+
+.wrap {
+  width: min(71rem,calc(100% - 5rem));
+  margin-inline:auto;
+}
+
+.hero {
+  color: #fbf4e7;
+  background:radial-gradient(ellipse at 78% 50%,#3a4030,var(--olive) 60%);
+}
+
+.topbar,.footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap:1.5rem;
+}
+
+.topbar {
+  min-height: 5rem;
+  border-bottom:1px solid #fff3d430;
+}
+
+.brand {
+  text-decoration: none;
+  font-size: 1.125rem;
+  font-weight:650;
+}
+
+.topbar nav {
+  display: flex;
+  gap:1.75rem;
+}
+
+.topbar nav a {
+  text-decoration: none;
+  color:#eee1c9;
+}
+
+.topbar nav a:hover,.brand:hover {
+  text-decoration: underline;
+  text-underline-offset:4px;
+}
+
+.hero-grid {
+  min-height: 32rem;
+  display: grid;
+  grid-template-columns: 1.25fr .85fr;
+  align-items: center;
+  gap: 2rem;
+  padding-block:4rem;
+}
+
+.hero-copy {
+  position: relative;
+  z-index:1;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: .875rem;
+  letter-spacing: .15em;
+  font-weight: 650;
+  color:#7b562c;
+}
+
+.hero .eyebrow {
+  color:var(--gold);
+}
+
+h1,h2,h3 {
+  line-height: 1.08;
+  font-weight: 550;
+  letter-spacing:-.045em;
+}
+
+h1 {
+  font-size: clamp(3rem,6.5vw,6rem);
+  margin-top:1rem;
+}
+
+h1 span {
+  display: block;
+  color:var(--gold);
+}
+
+.hero-text {
+  max-width: 33rem;
+  margin-block: 1.5rem 2rem;
+  color: #eee1c9;
+  font-size:1.16rem;
+}
+
+.hero-art {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  aspect-ratio: 1;
+  width: min(100%,25rem);
+  justify-self: center;
+  color:var(--gold);
+}
+
+.ring,.axis {
+  position: absolute;
+  z-index:-1;
+}
+
+.ring {
+  border-radius: 50%;
+  border:1px solid #dec18a70;
+}
+
+.ring-outer {
+  inset:1%;
+}
+
+.ring-inner {
+  inset: 6%;
+  border-color:#dec18a42;
+}
+
+.axis {
+  background:#dec18a40;
+}
+
+.axis-v {
+  width: 1px;
+  height: 100%;
+  left: 50%;
+  top:0;
+}
+
+.axis-h {
+  height: 1px;
+  width: 100%;
+  top: 50%;
+  left:0;
+}
+
+.seal,.art-year,.art-caption {
+  background:#343a2c;
+}
+
+.seal {
+  justify-self: center;
+  border: 1px solid #dec18a85;
+  padding: .15rem .5rem;
+  letter-spacing: .16em;
+  font-family: serif;
+  font-size:1.25rem;
+}
+
+.art-year {
+  font-size: clamp(3.2rem,8vw,6.9rem);
+  line-height: 1.1;
+  letter-spacing: -.075em;
+  padding-inline: .35em .43em;
+  font-weight:300;
+}
+
+.art-caption {
+  font-size: .9rem;
+  letter-spacing: .08em;
+  padding-bottom:.5rem;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 3.15rem;
+  padding: .65rem 1.35rem;
+  border: 1px solid transparent;
+  text-align: center;
+  text-decoration: none;
+  border-radius: .3rem;
+  font-weight: 650;
+  transition:background-color .15s;
+}
+
+.button-gold {
+  background: var(--gold);
+  color:#242a20;
+}
+
+.button-gold:hover {
+  background:#f2d6a1;
+}
+
+.button-dark {
+  background: var(--olive);
+  color:#fff8eb;
+}
+
+.button-dark:hover {
+  background:#3e4939;
+}
+
+.section {
+  padding-block:clamp(3rem,7vw,6rem);
+}
+
+.section-heading {
+  margin-bottom:2rem;
+}
+
+.section-heading p {
+  margin-top: .75rem;
+  color: var(--muted);
+  font-size:1.08rem;
+}
+
+h2 {
+  font-size:clamp(2rem,4.8vw,3.7rem);
+}
+
+h3 {
+  font-size:clamp(1.5rem,3vw,2.25rem);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap:1.1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.3rem,3.5vw,2.65rem);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background:var(--paper);
+}
+
+.subtitle {
+  margin-top: .55rem;
+  color:#675438;
+}
+
+.price {
+  font-size: clamp(2rem,4vw,3rem);
+  font-weight: 650;
+  letter-spacing: -.05em;
+  margin-block:.65rem .4rem;
+}
+
+.card ul {
+  padding-left: 1.15rem;
+  margin-block:1rem 1.4rem;
+}
+
+.card li+li {
+  margin-top:.23rem;
+}
+
+.card li::marker {
+  color:#946a37;
+}
+
+.card-bottom {
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top:1rem;
+}
+
+.details {
+  min-height: 3.2rem;
+  margin-bottom: .8rem;
+  color: var(--muted);
+  font-size:.92rem;
+}
+
+.card .button {
+  width:100%;
+}
+
+.button-question {
+  margin-top: .6rem;
+  border-color: #b7a481;
+  color: var(--olive);
+}
+
+.button-question:hover {
+  background: #f1e9d9;
+}
+
+.card-featured .button-question {
+  border-color: #dec18a85;
+  color: #fbf4e7;
+}
+
+.card-featured .button-question:hover {
+  background: #373c2e;
+}
+
+.card-featured {
+  background: var(--olive);
+  color: #fbf4e7;
+  border-color:var(--olive);
+}
+
+.card-featured .subtitle,.card-featured .details {
+  color:#e8d6b8;
+}
+
+.card-featured li::marker {
+  color:var(--gold);
+}
+
+.card-featured .card-bottom {
+  border-color:#dec18a55;
+}
+
+.booking-note {
+  margin-top: 1.25rem;
+  color:var(--muted);
+}
+
+.compare-band {
+  background: #eee6d6;
+  border-block:1px solid var(--line);
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  background: var(--paper);
+  border:1px solid var(--line);
+}
+
+th,td {
+  padding: .85rem .45rem;
+  border-bottom: 1px solid var(--line);
+  text-align:center;
+}
+
+th:first-child {
+  width: 38%;
+  text-align: left;
+  padding-left:1rem;
+}
+
+thead {
+  background: var(--olive);
+  color:#fff8eb;
+}
+
+td {
+  color:#4b5a3f;
+}
+
+.approach {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items:center;
+}
+
+.approach h2 {
+  margin-top:.65rem;
+}
+
+.approach .button {
+  margin-top:1rem;
+}
+
+footer {
+  background: var(--olive);
+  color:#eee1c9;
+}
+
+.footer-row {
+  padding-block:1.4rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space:nowrap;
+}
+
+@media(max-width:49rem) {
+  .wrap {
+    width:calc(100% - 2.5rem);
+  }
+  .hero-grid {
+    min-height: auto;
+    grid-template-columns: 1fr .52fr;
+    gap: 1rem;
+    padding-block:3rem;
+  }
+  .hero-art {
+    width:min(100%,16rem);
+  }
+  .art-caption {
+    font-size:.8rem;
+  }
+  .art-year {
+    font-size:clamp(2.5rem,8vw,4.5rem);
+  }
+}
+
+@media(max-width:37rem) {
+  .wrap {
+    width:calc(100% - 2rem);
+  }
+  .topbar {
+    min-height: 4rem;
+    gap:.75rem;
+  }
+  .brand {
+    font-size:1rem;
+  }
+  .topbar nav {
+    gap: .75rem;
+    font-size:.875rem;
+  }
+  .hero-grid {
+    display: block;
+    padding-block:3rem;
+  }
+  .hero-art {
+    display:none;
+  }
+  .cards,.approach {
+    grid-template-columns:1fr;
+  }
+  .details {
+    min-height:0;
+  }
+  th,td {
+    padding: .65rem .1rem;
+    font-size:.875rem;
+  }
+  th:first-child {
+    width: 34%;
+    padding-left: .45rem;
+    line-height:1.25;
+  }
+  .footer-row {
+    display:block;
+  }
+  .footer-row span {
+    display:block;
+  }
+  .footer-row span+span {
+    margin-top:.25rem;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior:auto;
+  }
+  .button {
+    transition:none;
+  }
+}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar"><a class="brand" href="#top">Ирина Старшинова</a><nav aria-label="Разделы сайта"><a href="#formats">Форматы</a><a href="#compare">Сравнение</a></nav></div>
+    <div class="hero-grid" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Бацзы · Цимэнь Дунь Цзя</p>
+        <h1>Годовой прогноз <span>на 2027 год</span></h1>
+        <p class="hero-text">Разберём, какие темы выйдут на первый план, и посмотрим, как учесть их в ваших решениях и планах на год.</p>
+        <a class="button button-gold" href="#formats">Выбрать формат</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="ring ring-outer"></span><span class="ring ring-inner"></span>
+        <span class="axis axis-v"></span><span class="axis axis-h"></span>
+        <span class="seal">丁未</span>
+        <span class="art-year">2027</span>
+        <span class="art-caption">Год Огненной Козы</span>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="section wrap" id="formats" aria-labelledby="formats-title">
+    <div class="section-heading">
+      <h2 id="formats-title">Выберите глубину прогноза</h2>
+      <p>От общей картины года до сопровождения с ежемесячными встречами.</p>
+    </div>
+    <div class="cards">
+      <article class="card" id="two-systems">
+        <h3>Прогноз по двум системам</h3>
+        <p class="subtitle">Бацзы и Цимэнь Дунь Цзя</p>
+        <p class="price">9 500 ₽</p>
+        <p>Если хотите понять общую картину года и разобраться в личных вопросах.</p>
+        <ul>
+          <li>Ключевые темы года — работа и финансы, отношения, здоровье, недвижимость и другие сферы</li>
+          <li>Влияние энергий года на вас лично по Бацзы и Цимэнь Дунь Цзя</li>
+          <li>Возможности и сферы, которые требуют внимания</li>
+          <li>Ответы на ваши личные вопросы</li>
+        </ul>
+        <div class="card-bottom"><p class="details">Письменный разбор или видеозвонок<br>Готовность за 3–5 дней</p><a class="button button-dark" data-plan="two-systems" href="https://payform.ru/c9d4l01/" aria-label="Оплатить — 9 500 ₽">Оплатить</a><a class="button button-question" href="https://ig.me/m/china_metaphysics" aria-label="Задать вопрос специалисту — Прогноз по двум системам">Задать вопрос специалисту</a></div>
+      </article>
+      <article class="card" id="strategy">
+        <h3>Прогноз и стратегия</h3>
+        <p class="subtitle">Годовой прогноз и план достижения целей</p>
+        <p class="price">11 900 ₽</p>
+        <p>Если у вас есть конкретные планы и вы хотите понять, как их реализовать.</p>
+        <ul>
+          <li>Ключевые темы года — работа и финансы, отношения, здоровье, недвижимость и другие сферы</li>
+          <li>Влияние энергий года на вас лично по Бацзы и Цимэнь Дунь Цзя</li>
+          <li>Возможности и сферы, которые требуют внимания</li>
+          <li>Ответы на ваши личные вопросы</li>
+          <li>Оценка потенциала ваших планов на год</li>
+          <li>Стратегия достижения целей</li>
+          <li>Конкретные действия и способы снизить риски</li>
+        </ul>
+        <div class="card-bottom"><p class="details">Письменный разбор или видеозвонок<br>Готовность за 3–5 дней</p><a class="button button-dark" data-plan="strategy" href="https://payform.ru/frd4l1U/" aria-label="Оплатить — 11 900 ₽">Оплатить</a><a class="button button-question" href="https://ig.me/m/china_metaphysics" aria-label="Задать вопрос специалисту — Прогноз и стратегия">Задать вопрос специалисту</a></div>
+      </article>
+      <article class="card" id="monthly">
+        <h3>Прогноз по месяцам</h3>
+        <p class="subtitle">Годовая стратегия и помесячный разбор</p>
+        <p class="price">24 000 ₽</p>
+        <p>Если хотите заранее понимать, когда действовать, а когда дать ситуации время.</p>
+        <ul>
+          <li>Ключевые темы года — работа и финансы, отношения, здоровье, недвижимость и другие сферы</li>
+          <li>Влияние энергий года на вас лично по Бацзы и Цимэнь Дунь Цзя</li>
+          <li>Возможности и сферы, которые требуют внимания</li>
+          <li>Ответы на ваши личные вопросы</li>
+          <li>Оценка потенциала ваших планов на год</li>
+          <li>Стратегия достижения целей</li>
+          <li>Конкретные действия и способы снизить риски</li>
+          <li>Разбор каждого месяца года</li>
+          <li>Периоды для активных действий и периоды, когда лучше взять паузу</li>
+          <li>Рекомендации на каждый месяц</li>
+        </ul>
+        <div class="card-bottom"><p class="details">Единый документ<br>Готовность за 5–7 дней</p><a class="button button-dark" data-plan="monthly" href="https://payform.ru/gbd4l2b/" aria-label="Оплатить — 24 000 ₽">Оплатить</a><a class="button button-question" href="https://ig.me/m/china_metaphysics" aria-label="Задать вопрос специалисту — Прогноз по месяцам">Задать вопрос специалисту</a></div>
+      </article>
+      <article class="card card-featured" id="support">
+        <h3>Годовое сопровождение</h3>
+        <p class="subtitle">Прогноз и поддержка в течение года</p>
+        <p class="price">65 000 ₽</p>
+        <p>Если важно иметь возможность обсудить изменения и скорректировать планы.</p>
+        <ul>
+          <li>Ключевые темы года — работа и финансы, отношения, здоровье, недвижимость и другие сферы</li>
+          <li>Влияние энергий года на вас лично по Бацзы и Цимэнь Дунь Цзя</li>
+          <li>Возможности и сферы, которые требуют внимания</li>
+          <li>Ответы на ваши личные вопросы</li>
+          <li>Оценка потенциала ваших планов на год</li>
+          <li>Стратегия достижения целей</li>
+          <li>Конкретные действия и способы снизить риски</li>
+          <li>Разбор каждого месяца года</li>
+          <li>Периоды для активных действий и периоды, когда лучше взять паузу</li>
+          <li>Рекомендации на каждый месяц</li>
+          <li>Подведение итогов месяца при необходимости</li>
+          <li>Корректировка планов на следующий месяц</li>
+          <li>Подсказки при изменении ситуации и по срочным вопросам</li>
+        </ul>
+        <div class="card-bottom"><p class="details">Единый документ и одна встреча в начале каждого месяца в удобном формате</p><a class="button button-gold" data-plan="support" href="https://payform.ru/hhd4l2O/" aria-label="Оплатить — 65 000 ₽">Оплатить</a><a class="button button-question" href="https://ig.me/m/china_metaphysics" aria-label="Задать вопрос специалисту — Годовое сопровождение">Задать вопрос специалисту</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="compare-band" id="compare" aria-labelledby="compare-title">
+    <div class="wrap section">
+      <div class="section-heading"><h2 id="compare-title">Сравните форматы</h2></div>
+      <table>
+        <caption class="sr-only">Что входит в каждый вариант прогноза</caption>
+        <thead><tr><th scope="col">Что входит</th><th scope="col">9 500 ₽</th><th scope="col">11 900 ₽</th><th scope="col">24 000 ₽</th><th scope="col">65 000 ₽</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ключевые темы года</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Две системы</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Стратегия и работа с рисками</th><td><span class="sr-only">Не входит</span></td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Разбор по месяцам</th><td><span class="sr-only">Не входит</span></td><td><span class="sr-only">Не входит</span></td><td>✓</td><td>✓</td></tr>
+          <tr><th scope="row">Сопровождение в течение года</th><td><span class="sr-only">Не входит</span></td><td><span class="sr-only">Не входит</span></td><td><span class="sr-only">Не входит</span></td><td>✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="wrap section approach">
+    <div><p class="eyebrow">Как строится работа</p><h2>Начинаем с вашей ситуации</h2></div>
+    <div><p>Расскажите, какие сферы для вас важнее, что вы планируете на год и какие вопросы хотите прояснить. Это поможет мне сделать разбор полезным для ваших решений.</p><a class="button button-dark" href="https://ig.me/m/china_metaphysics">Написать Ирине</a></div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>Ирина Старшинова</span><span>Бацзы · Цимэнь Дунь Цзя · Фэншуй</span></div></footer>
+</body>
+</html>
